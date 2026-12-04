@@ -1468,6 +1468,79 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "3147",
+   "data": "22/07/2026",
+   "cliente": "TEKNOTUBI SRL",
+   "righe": {
+    "431258": {
+     "sospesa": null
+    },
+    "431608": {
+     "sospesa": null
+    },
+    "43200ML": {
+     "sospesa": null
+    },
+    "43250ML": {
+     "sospesa": null
+    },
+    "43315ML": {
+     "sospesa": null
+    },
+    "43400ML": {
+     "sospesa": null
+    },
+    "43500ML": {
+     "sospesa": null
+    },
+    "43630ML": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "431258",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "431608",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "43200ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "43250ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "43315ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "43400ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "43500ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "43630ML",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
