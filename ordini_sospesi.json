@@ -1233,6 +1233,111 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "4864",
+   "data": "27/10/2025",
+   "cliente": "CONSORZIO COCIV",
+   "righe": {
+    "19B110E": {
+     "sospesa": null
+    },
+    "19P110": {
+     "sospesa": null
+    },
+    "19B125E": {
+     "sospesa": null
+    },
+    "19P125": {
+     "sospesa": null
+    },
+    "19P125E": {
+     "sospesa": null
+    },
+    "19B160E": {
+     "sospesa": null
+    },
+    "19P160": {
+     "sospesa": null
+    },
+    "19P160E": {
+     "sospesa": null
+    },
+    "19B200E": {
+     "sospesa": null
+    },
+    "19P200": {
+     "sospesa": null
+    },
+    "19P200E": {
+     "sospesa": null
+    },
+    "06B180P16": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19B110E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19B125E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P125E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19B160E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P160E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19B200E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P200E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "06B180P16",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
