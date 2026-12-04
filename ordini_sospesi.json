@@ -891,6 +891,239 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "194",
+   "data": "16/01/2025",
+   "cliente": "CONSORZIO DOLOMITI WEBUILD IMPLENIA",
+   "righe": {
+    "06B160P10D": {
+     "sospesa": null
+    },
+    "06B200P10D": {
+     "sospesa": null
+    },
+    "06B250P10D": {
+     "sospesa": null
+    },
+    "49M200": {
+     "sospesa": null
+    },
+    "49GE160": {
+     "sospesa": null
+    },
+    "49GE200": {
+     "sospesa": null
+    },
+    "49GE250": {
+     "sospesa": null
+    },
+    "49GE45110": {
+     "sospesa": null
+    },
+    "49GE45200": {
+     "sospesa": null
+    },
+    "49GE45250": {
+     "sospesa": null
+    },
+    "48G110": {
+     "sospesa": null
+    },
+    "48G160": {
+     "sospesa": null
+    },
+    "48G200": {
+     "sospesa": null
+    },
+    "48G250": {
+     "sospesa": null
+    },
+    "48G45110": {
+     "sospesa": null
+    },
+    "48G45160": {
+     "sospesa": null
+    },
+    "48G45200": {
+     "sospesa": null
+    },
+    "48G45250": {
+     "sospesa": null
+    },
+    "499580110110": {
+     "sospesa": null
+    },
+    "499580160110": {
+     "sospesa": null
+    },
+    "499580200110": {
+     "sospesa": null
+    },
+    "499580250110": {
+     "sospesa": null
+    },
+    "48C16010": {
+     "sospesa": null
+    },
+    "48C20010": {
+     "sospesa": null
+    },
+    "48C25010": {
+     "sospesa": null
+    },
+    "49F160": {
+     "sospesa": null
+    },
+    "49F200": {
+     "sospesa": null
+    },
+    "49F250": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "06B160P10D",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "06B200P10D",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "06B250P10D",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49M200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49GE160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49GE200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49GE250",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49GE45110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49GE45200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49GE45250",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G250",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G45110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G45160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G45200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48G45250",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "499580110110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "499580160110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "499580200110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "499580250110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48C16010",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48C20010",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "48C25010",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49F160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49F200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:15",
+     "art": "49F250",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
