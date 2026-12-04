@@ -1165,6 +1165,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "202",
+   "data": "14/01/2026",
+   "cliente": "NUOVA BAI SRL",
+   "righe": {
+    "31NT050": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:16",
+     "art": "31NT050",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
