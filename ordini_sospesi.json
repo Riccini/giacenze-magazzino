@@ -1387,6 +1387,87 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "5419",
+   "data": "29/11/2024",
+   "cliente": "COSTRUZIONI EDILI BARALDINI QUIRINO S.p.A.",
+   "righe": {
+    "433158": {
+     "sospesa": null
+    },
+    "434008": {
+     "sospesa": null
+    },
+    "435008": {
+     "sospesa": null
+    },
+    "439308": {
+     "sospesa": null
+    },
+    "4312008": {
+     "sospesa": null
+    },
+    "4313958": {
+     "sospesa": null
+    },
+    "432008F4S4TNT": {
+     "sospesa": null
+    },
+    "433158F4S4TNT": {
+     "sospesa": null
+    },
+    "19DP160": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "433158",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "434008",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "435008",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "432008F4S4TNT",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "433158F4S4TNT",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19DP160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "439308",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "4312008",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "4313958",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
