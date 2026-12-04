@@ -874,6 +874,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "248",
+   "data": "19/01/2026",
+   "cliente": "BAUTECHNIK GMBH srl",
+   "righe": {
+    "19P160E": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:14",
+     "art": "19P160E",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
