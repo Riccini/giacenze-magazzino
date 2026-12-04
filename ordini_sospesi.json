@@ -625,6 +625,255 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "1230",
+   "data": "23/03/2026",
+   "cliente": "IDROPLAST VERNOCCHI srl",
+   "righe": {
+    "0640P16": {
+     "sospesa": null
+    },
+    "0650P16": {
+     "sospesa": null
+    },
+    "0663P16": {
+     "sospesa": null
+    },
+    "0690P16": {
+     "sospesa": null
+    },
+    "06B50P16": {
+     "sospesa": null
+    },
+    "06B63P16": {
+     "sospesa": null
+    },
+    "06B75P16": {
+     "sospesa": null
+    },
+    "06B125P16": {
+     "sospesa": null
+    },
+    "06B140P16": {
+     "sospesa": null
+    },
+    "0925S5": {
+     "sospesa": null
+    },
+    "0932S5": {
+     "sospesa": null
+    },
+    "0940S5": {
+     "sospesa": null
+    },
+    "0950S5": {
+     "sospesa": null
+    },
+    "0963S5": {
+     "sospesa": null
+    },
+    "0975S5": {
+     "sospesa": null
+    },
+    "09B32S5": {
+     "sospesa": null
+    },
+    "09B40S5": {
+     "sospesa": null
+    },
+    "09B50S5": {
+     "sospesa": null
+    },
+    "09B63S5": {
+     "sospesa": null
+    },
+    "09B75S5": {
+     "sospesa": null
+    },
+    "09B90S5": {
+     "sospesa": null
+    },
+    "09B110S5": {
+     "sospesa": null
+    },
+    "09B125S5": {
+     "sospesa": null
+    },
+    "09B140S5": {
+     "sospesa": null
+    },
+    "09B160S5": {
+     "sospesa": null
+    },
+    "19DP110": {
+     "sospesa": null
+    },
+    "19DP125": {
+     "sospesa": null
+    },
+    "19DP200": {
+     "sospesa": null
+    },
+    "19P125": {
+     "sospesa": null
+    },
+    "19P200": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0640P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0650P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0663P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0690P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "06B50P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "06B63P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "06B75P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "06B125P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "06B140P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0925S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0932S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0940S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0950S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0963S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "0975S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B32S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B40S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B50S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B63S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B75S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B90S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B110S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B125S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B140S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "09B160S5",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "19DP110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "19DP125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "19DP200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:13",
+     "art": "19P200",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
