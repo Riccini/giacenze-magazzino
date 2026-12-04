@@ -1124,6 +1124,47 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "5683",
+   "data": "22/12/2025",
+   "cliente": "PRAVATO SPA",
+   "righe": {
+    "43250ML": {
+     "sospesa": null
+    },
+    "43315ML": {
+     "sospesa": null
+    },
+    "43630ML": {
+     "sospesa": null
+    },
+    "43800ML": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:16",
+     "art": "43250ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:16",
+     "art": "43315ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:16",
+     "art": "43630ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:16",
+     "art": "43800ML",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
