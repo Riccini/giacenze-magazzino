@@ -1338,6 +1338,55 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "1228",
+   "data": "23/03/2026",
+   "cliente": "PLASTOMEC srl",
+   "righe": {
+    "19P200": {
+     "sospesa": null
+    },
+    "19P160": {
+     "sospesa": null
+    },
+    "19P125": {
+     "sospesa": null
+    },
+    "19P090": {
+     "sospesa": null
+    },
+    "19DP200": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P200",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19P090",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "04/12/2026 09:18",
+     "art": "19DP200",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
