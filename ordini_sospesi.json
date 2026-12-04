@@ -1182,6 +1182,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "1667",
+   "data": "14/04/2025",
+   "cliente": "IDROAGRIFER SRL",
+   "righe": {
+    "08IR25P06M2": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:16",
+     "art": "08IR25P06M2",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
