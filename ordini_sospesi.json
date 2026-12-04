@@ -1614,6 +1614,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "3293",
+   "data": "30/07/2026",
+   "cliente": "I.G.T. srl",
+   "righe": {
+    "19P110": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "04/12/2026 09:19",
+     "art": "19P110",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
