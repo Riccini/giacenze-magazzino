@@ -631,6 +631,11 @@ const Lib = (() => {
     SEDICI: { n: 'Sedici Plus', out: '#a65e2e', inn: '#efeee9', corr: true, bell: true },
     TRIPPLO: { n: 'Tripplo+', out: '#a65e2e', inn: '#efeee9', bell: true },
     MONOPIPE: { n: 'Monopipe+', out: '#a65e2e', inn: '#9b5629', bell: true },
+    // Ecopozzo (PPHM, pozzi artesiani) e Eco-Sond (geotecnica): verde acqua fuori, chiaro dentro
+    ECOPOZZO_B: { n: 'Ecopozzo a bicchiere', out: '#1d9b93', inn: '#e9eeee', bell: true },
+    ECOPOZZO_F: { n: 'Ecopozzo filettato', out: '#1d9b93', inn: '#e9eeee', thread: true },
+    ECOPOZZO_M: { n: 'Ecopozzo a manicotto', out: '#1d9b93', inn: '#e9eeee', bell: true, sleeve: '#b9bec3' },
+    ECOSOND: { n: 'Eco-Sond', out: '#1d9b93', inn: '#e9eeee', thread: true },
   };
   const FG_OF = {
     POLIER: 'PE', POLIER_MAR: 'PE', POLIER_RC: 'PE', POLIER_RC2: 'PE', POLIER_GAS: 'PE', REDLINE: 'PE',
@@ -638,11 +643,13 @@ const Lib = (() => {
     CORRUGAR: 'CORR', CORRUGAR_ROSSO: 'CORR', CORRUGAR_BLU: 'CORR', CORRUGAR_GIALLO: 'CORR', CORRUGAR_NERO: 'CORR', CORRUGAR_750: 'CORR',
     DRENOCOR: 'CORR', DRENOFILTER: 'CORR', DRENOBAR: 'CORR', DRENOBAR_TNT: 'CORR',
     SUPERFLUID: 'SUPERFLUID', KINGCOR: 'KINGCOR', SEDICI: 'SEDICI', TRIPPLO: 'TRIPPLO', MONOPIPE: 'MONOPIPE',
+    ECOPOZZO_B: 'ECOB', ECOPOZZO_F: 'ECOF', ECOPOZZO_M: 'ECOM', ECOSOND: 'ECOS',
   };
   const FG_NAME = {
     'B|PE': 'Polier, Polier Gas, Redline', 'R|PE': 'Polier, Polier Gas, Redline', 'R|PEBD': 'Polier BD, Irriga, Garden', 'B|PEBD': 'Polier BD',
     'R|CORR': 'Corrugar, Drenocor, Drenofilter', 'B|CORR': 'Corrugar, Drenobar',
     'B|SUPERFLUID': 'Superfluid', 'B|KINGCOR': 'Kingcor', 'B|SEDICI': 'Sedici Plus', 'B|TRIPPLO': 'Tripplo+', 'B|MONOPIPE': 'Monopipe+',
+    'B|ECOB': 'Ecopozzo a bicchiere', 'B|ECOF': 'Ecopozzo filettato', 'B|ECOM': 'Ecopozzo a manicotto', 'B|ECOS': 'Eco-Sond',
   };
   function famFromDesc(D) {
     if (/SUPERFLUID/.test(D)) return 'SUPERFLUID';
@@ -770,6 +777,14 @@ const Lib = (() => {
         case 'SEDICI': idm = SD.id[dn]; cap = SD.pal[dn]; break;
         case 'TRIPPLO': case 'MONOPIPE': idm = TR.id[dn]; cap = TR.pal[dn]; break;
         case 'CORR': idm = CB.id[dn]; break;
+        case 'ECOB': case 'ECOF': case 'ECOM': case 'ECOS': {
+          // Ecopozzo / Eco-Sond: dal listino; bancale largo circa 1,24 m
+          const t = ECO_TAB[key];
+          hex = k.fg === 'ECOF' || k.fg === 'ECOS';
+          if (t) return { od: t.od, idm: t.idm, cap: t.cap, palW: 1.24, palH: null, bellL: t.bellL, bellD: t.bellD, hex, stima: false, palStima: false };
+          const per = Math.max(1, Math.floor((1.24 - 0.1) / (dn / 1000))), rows = Math.max(1, Math.floor((1.24 - 0.14) / (dn / 1000 * (hex ? 0.866 : 1))));
+          return { od: dn, idm: Math.round(dn * 0.88), cap: per * rows, palW: 1.24, palH: null, bellL: k.fg === 'ECOB' || k.fg === 'ECOM' ? 130 : 85, bellD: k.fg === 'ECOF' || k.fg === 'ECOS' ? dn : Math.round(dn * 1.1), hex, stima: true, palStima: true };
+        }
         default: hex = true;
       }
       if (!idm) { idm = Math.round(od * 0.82); stima = true; }
@@ -807,6 +822,65 @@ const Lib = (() => {
 
   /* ---------- 4. Catalogo codici (dai listini novembre/dicembre 2025) ---------- */
   const CATALOG = {};
+  // Ecopozzo / Eco-Sond (listino perforazioni verticali, aprile 2026). Righe: codice, DN, Ø interno, lunghezza utile A (m),
+  // A+B (mm), C = Ø bicchiere o manicotto (mm), barre per bancale, codici fessurati (F3N: 3 file di fessure)
+  const S3 = ['F305', 'F312', 'F316', 'F320'], S6 = ['F605', 'F612', 'F616', 'F620'];
+  const ECO_ROWS = [
+    // tab. 1 - innesto a bicchiere liscio
+    ...[['16125SP63', 125, 113, 3, 3120, 139, 81, S3], ['16140SN83', 140, 130, 3, 3120, 150, 64, []], ['16140SN203', 140, 127, 3, 3120, 153, 64, S3],
+      ['16140SN20', 140, 127, 5, 5120, 153, 40, S3], ['16140SN25', 140, 125, 5, 5120, 156, 40, S3], ['16160SN83', 160, 148, 3, 3120, 173, 36, S3],
+      ['16160SN12', 160, 146, 5, 5120, 175, 36, S3], ['16160SN20', 160, 143, 5, 5120, 178, 36, S3], ['16180SN6', 180, 168, 3, 3170, 193, 25, []],
+      ['16180SN8', 180, 166, 5, 5120, 195, 25, S3], ['16180SN20', 180, 163, 5, 5120, 198, 25, S3], ['16200SN8', 200, 186, 5, 5130, 215, 25, S6],
+      ['16200SN12', 200, 183, 5, 5130, 218, 25, S6], ['16200SN20', 200, 180, 5, 5130, 221, 25, S6], ['16225SN25', 225, 200, 5, 5130, 252, 16, S3],
+      ['16250SN8', 250, 233, 5, 5150, 269, 16, S6], ['16250SN12', 250, 230, 5, 5150, 272, 16, S6], ['16250SN20', 250, 224, 5, 5150, 278, 16, S6],
+      ['16315SN4', 315, 298, 5, 5170, 334, 9, S6], ['16315SN8', 315, 295, 5, 5170, 337, 9, S6], ['16400SN4', 400, 380, 5, 5230, 423, 9, S6]]
+      .map(([c, dn, id, A, AB, C, cap, sx]) => ({ fam: 'ECOPOZZO_B', c, dn, id, A, AB, C, cap, fess: sx.map(x => c + x) })),
+    // tab. 2 - innesto a filetto senza bicchiere
+    ...[['16125F3', 125, 108.2, 3, 3080, 85, ['161253FF305', '161253FF312', '161253FF316', '161253FF320']],
+      ['16140F3', 140, 122.8, 3, 3085, 60, ['16140FF3305', '16140FF3312', '16140FF3316', '16140FF3320']], ['16140F', 140, 122.8, 5, 5085, 39, ['16140FF305', '16140FF312', '16140FF316', '16140FF320']],
+      ['16160F3', 160, 138.8, 3, 3085, 60, ['16160FF3305', '16160FF3312', '16160FF3316', '16160FF3320']], ['16160F', 160, 138.8, 5, 5085, 39, ['16160FF305', '16160FF312', '16160FF316', '16160FF320']],
+      ['16180F3', 180, 158.4, 3, 3085, 39, ['16180FF3305', '16180FF3312', '16180FF3316', '16180FF3320']], ['16180F', 180, 158.4, 5, 5085, 22, ['16180FF305', '16180FF312', '16180FF316', '16180FF320']],
+      ['1618013F', 180, 154, 5, 5085, 22, ['1618013FF305', '1618013FF312', '1618013FF316', '1618013FF320']],
+      ['16200F3', 200, 174, 3, 3085, 32, ['16200FF3305', '16200FF3312', '16200FF3316', '16200FF3320']], ['16200F', 200, 174, 5, 5085, 18, ['16200FF605', '16200FF612', '16200FF616', '16200FF620']],
+      ['16200F16', 200, 167, 5, 5085, 18, ['16200F16F612', '16200F16F616', '16200F16F620']],
+      ['16225F', 225, 200, 5, 5088, 14, ['16225125FF305', '16225125FF312', '16225125FF316', '16225125FF320']], ['1622516F', 225, 192, 5, 5118, 14, ['1622516FF312', '1622516FF316', '1622516FF320']],
+      ['1622518F', 225, 185, 5, 5118, 14, ['1622518FF312', '1622518FF316', '1622518FF320']],
+      ['16250F', 250, 222.8, 5, 5085, 18, ['16250FF605', '16250FF612', '16250FF616', '16250FF620']], ['1625020F', 250, 210, 5, 5120, 11, ['1625020FF312', '1625020FF316', '1625020FF320']],
+      ['1631515F', 315, 285, 5, 5110, 5, ['1631515FF312', '1631515FF316', '1631515FF320']], ['16315F', 315, 265, 5, 5130, 5, ['16315FF312', '16315FF316', '16315FF620']],
+      ['16330F', 330, 292, 5, 5130, 5, ['16330FF312', '16330FF316', '16330FF320']], ['16350F', 350, 300, 5, 5130, 4, ['16350FF312', '16350FF316', '16350FF320']],
+      ['16400F', 400, 372, 5, 5130, 4, ['16400FF312', '16400FF316', '16400FF620']],
+      ['1650019FM5', 500, 462, 5, 5138, 2, ['1650019FM5F312', '1650019FMF316', '1650019FM5F320']], ['16500F5', 500, 452, 5, 5132, 2, ['16500F5F312', '16500F5F316', '16500F5F320']]]
+      .map(([c, dn, id, A, AB, cap, fess]) => ({ fam: 'ECOPOZZO_F', c, dn, id, A, AB, C: dn, cap, fess })),
+    // tab. 3 - innesto a manicotto filettato
+    ...[['16125084BF3', 125, 108.2, 3, 3085, 137, 50, 1], ['16140075BF', 140, 125, 5, 5085, 156, 24, 1], ['16160106BF', 160, 138.8, 5, 5085, 176, 20, 1],
+      ['16180108BF', 180, 158.4, 5, 5085, 198, 18, 1], ['16200130BF', 200, 174, 5, 5085, 220, 18, 1], ['16225125BF', 225, 200, 5, 5100, 240, 14, 1],
+      ['16225165BF', 225, 192, 5, 5100, 240, 14, 0], ['16250136BF', 250, 222.8, 5, 5120, 275, 11, 1], ['16250200BF', 250, 210, 5, 5120, 275, 11, 0],
+      ['16315150BF', 315, 285, 5, 5130, 350, 5, 0], ['16315250BF', 315, 265, 5, 5130, 350, 5, 0], ['16400190BF', 400, 362, 5, 5140, 445, 4, 0], ['16400300BF', 400, 340, 5, 5140, 445, 4, 0]]
+      .map(([c, dn, id, A, AB, C, cap, f05]) => ({ fam: 'ECOPOZZO_M', c, dn, id, A, AB, C, cap, fess: (f05 ? S3 : S3.slice(1)).map(x => c + x) })),
+    // tab. 4 - Eco-Sond (geotecnica), innesto a filetto senza bicchiere
+    ...[['16075F1', 75, 64, 1, 1047, 52, '160751F'], ['16075F3', 75, 64, 3, 3047, 52, '160753F'], ['16090F1', 90, 77, 1, 1056, 39, '160901F'],
+      ['16090F3', 90, 77, 3, 3056, 39, '160903F'], ['16114F1', 114, 102, 1, 1070, 48, '161141F'], ['16114F3', 114, 102, 3, 3070, 48, '161143F']]
+      .map(([c, dn, id, A, AB, cap, fb]) => ({ fam: 'ECOSOND', c, dn, id, A, AB, C: dn, cap, fess: S3.map(x => fb + x) })),
+  ];
+  // misure per articolo (famiglia, DN, lunghezza): dalla prima riga del listino; Ø interno = il più piccolo (spessore maggiore)
+  const ECO_TAB = {};
+  for (const r of ECO_ROWS) {
+    const key = `B|${FG_OF[r.fam]}|${r.dn}|${r.A}`, B = Math.max(0, r.AB - r.A * 1000);
+    const t = ECO_TAB[key] || (ECO_TAB[key] = { od: r.dn, idm: r.id, cap: r.cap, bellL: B, bellD: r.C });
+    t.idm = Math.min(t.idm, r.id); t.bellL = Math.max(t.bellL, B); t.bellD = Math.max(t.bellD, r.C);
+    CATALOG[r.c] = { fam: r.fam, key };
+    r.fess.forEach(fc => { CATALOG[fc] = { fam: r.fam, key, fess: true }; });
+  }
+  // Ecopozzo / Eco-Sond non in listino: dalla descrizione ("ECOPOZZO PP 200x10 SN20 5m BICCH.", "... FIL. M/F 5m F3N 0,5")
+  function ecoClassify(D, code) {
+    const c = String(code || '').toUpperCase();
+    const m = D.match(/(\d{2,3})\s*X\s*\d/), ml = D.match(/(\d+(?:[.,]\d+)?)\s*M\b/);
+    if (!m) return null;
+    const dn = +m[1], len = ml ? num(ml[1]) : 6;
+    const fam = /SOND/.test(D) ? 'ECOSOND' : /BIC/.test(D) ? 'ECOPOZZO_B' : /MANIC/.test(D) || /\d+B[FL]/.test(c) ? 'ECOPOZZO_M' : /FIL/.test(D) ? 'ECOPOZZO_F' : /SN|SP/.test(c) ? 'ECOPOZZO_B' : 'ECOPOZZO_F';
+    const fess = /F3N|FESS|MICRO/.test(D) || /F[36]\d{2}$/.test(c);
+    return { tipo: 'barra', fam, fg: FG_OF[fam], dn, len, key: `B|${FG_OF[fam]}|${dn}|${len}`, fess };
+  }
   (function gen() {
     const p3 = n => String(n).padStart(3, '0');
     const add = (code, fam, t, fg, dn, len) => { CATALOG[code] = { fam, key: `${t}|${fg}|${dn}|${len}` }; };
@@ -879,6 +953,10 @@ const Lib = (() => {
       const kk = parseKey(cu.key); return { tipo: kk.tipo, fam: cu.fam, fg: kk.fg, dn: kk.dn, len: kk.len, key: cu.key };
     }
     const cat = CATALOG[String(code || '').toUpperCase().trim()];
+    if (!/^(PZ|NR|N|CAD)$/.test(um)) {
+      if (cat && cat.fam && cat.fam.startsWith('ECO')) { const k = parseKey(cat.key); return { tipo: 'barra', fam: cat.fam, fg: k.fg, dn: k.dn, len: k.len, key: cat.key, fess: !!cat.fess }; }
+      if (/ECOPOZZO|ECO.?SOND|TRINACRIA\s+WELLS/.test(D)) { const e = ecoClassify(D, code); if (e) return e; }
+    }
     let len = null, rest = D, m;
     if ((m = D.match(/(\d+(?:[.,]\d+)?)\s*M(?:T|L)?\.?\s*$/))) { len = num(m[1].replace('.', ',')); rest = D.slice(0, m.index); }
     else if ((m = D.match(/\bM\s?(\d+(?:[.,]\d+)?)\s*$/))) { len = num(m[1].replace('.', ',')); rest = D.slice(0, m.index); }
@@ -1127,7 +1205,7 @@ const Lib = (() => {
         if (c.tipo === 'barra') {
           for (let i = 0; i < pz; i++) pieces.push({
             rec, ri, nest: r.nest === 'no' || typeof r.nest === 'number' ? r.nest : undefined, key: c.key, fam, dn: c.dn, len: c.len, od: dm.od / 1000, idm: dm.idm / 1000,
-            bellL: (dm.bellL || 0) / 1000, bellD: (dm.bellD || 0) / 1000, hex: !!dm.hex, guests: [], fill: 0, parent: null,
+            bellL: (dm.bellL || 0) / 1000, bellD: (dm.bellD || 0) / 1000, hex: !!dm.hex, guests: [], fill: 0, parent: null, fess: !!c.fess,
           });
         } else {
           for (let i = 0; i < pz; i++) rolls.push({
@@ -3013,8 +3091,20 @@ const FIREBASE_DOC = 'carico-camion/database';
     return t;
   }
   // tubo dritto: righe coestruse lungo la barra, corrugazione ad anelli, tessuto non tessuto
-  function pipeMat(fam, color, len, od, real) {
+  function pipeMat(fam, color, len, od, real, fess) {
     const F = famOf(fam);
+    if (fess) return cached(`pmf|${fam}|${color}|${len}|${od}`, () => {
+      // tubo fessurato (F3N): 3 file di tagli trasversali a 120° l'una dall'altra, lungo tutto il tubo
+      const t = canvasTex(96, 8, (g, w, h) => {
+        g.fillStyle = color; g.fillRect(0, 0, w, h);
+        g.fillStyle = shadeHex(color, 0.35);
+        [1 / 6, 1 / 2, 5 / 6].forEach(u => g.fillRect(Math.round((u - 0.09) * w), 3, Math.round(0.18 * w), 2));
+      });
+      t.repeat.set(1, len / 0.035);
+      const m = new THREE.MeshStandardMaterial({ color: '#ffffff', map: t, roughness: 0.5, metalness: 0.02 });
+      m.userData.keep = true;
+      return m;
+    });
     return cached(`pm|${fam}|${color}|${len}|${od}|${real}`, () => {
       const t = canvasTex(F.corr ? 16 : 128, F.corr ? 32 : 4, (g, w, h) => {
         g.fillStyle = color; g.fillRect(0, 0, w, h);
@@ -3083,7 +3173,7 @@ const FIREBASE_DOC = 'carico-camion/database';
     }
     const inst = new Map();
     const push = (pc, y, z, flip, hostX) => {
-      const k = `${pc.fam}|${pc.od}|${pc.idm}|${pc.len}|${pc.bellL}|${pc.bellD}`;
+      const k = `${pc.fam}|${pc.od}|${pc.idm}|${pc.len}|${pc.bellL}|${pc.bellD}|${pc.fess ? 1 : 0}`;
       if (!inst.has(k)) inst.set(k, { pc, list: [] });
       const bx = hostX ?? (flip ? x0 + pc.bellL : x0);
       inst.get(k).list.push({ x: bx, y, z, flip });
@@ -3095,11 +3185,11 @@ const FIREBASE_DOC = 'carico-camion/database';
       const F = famOf(pc.fam), outer = real ? F.out : clientColor, inner = real ? F.inn : shadeHex(clientColor, 0.7);
       const n = list.length;
       const mk = (geo, mat) => { const im = new THREE.InstancedMesh(geo, mat, n); g.add(im); return im; };
-      const body = mk(unitCyl, pipeMat(pc.fam, outer, pc.len, pc.od, real));
+      const body = mk(unitCyl, pipeMat(pc.fam, outer, pc.len, pc.od, real, pc.fess));
       const innerM = mk(unitCyl, plainMat(inner, 0.6, THREE.BackSide));
       const capM = plainMat(shadeHex(outer, 1.2), 0.6, THREE.DoubleSide);
       const capA = mk(unitRing, capM), capB = mk(unitRing, capM);
-      const bell = pc.bellL > 0 ? mk(unitCyl, plainMat(shadeHex(outer, 1.06), 0.45)) : null;
+      const bell = pc.bellL > 0 ? mk(unitCyl, plainMat(real && F.sleeve ? F.sleeve : F.thread ? shadeHex(outer, 0.85) : shadeHex(outer, 1.06), 0.45)) : null;
       list.forEach((e, i) => {
         const cx = e.x + pc.len / 2;
         m4.compose(ps.set(cx, e.y, e.z), q4, sc.set(pc.len, pc.od, pc.od)); body.setMatrixAt(i, m4);
