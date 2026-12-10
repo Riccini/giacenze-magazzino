@@ -2136,6 +2136,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "1829",
+   "data": "28/04/2025",
+   "cliente": "CO.GE. SRL",
+   "righe": {
+    "19DP160": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:53",
+     "art": "19DP160",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
