@@ -1631,6 +1631,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "90",
+   "data": "09/01/2026",
+   "cliente": "TITTARELLI EDILIZIA srl U.",
+   "righe": {
+    "19P050": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:50",
+     "art": "19P050",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
