@@ -1787,6 +1787,111 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "3755",
+   "data": "15/09/2026",
+   "cliente": "EDILIZIA RINALDI srl",
+   "righe": {
+    "431258": {
+     "sospesa": null
+    },
+    "43250ML": {
+     "sospesa": null
+    },
+    "43315ML": {
+     "sospesa": null
+    },
+    "43400ML": {
+     "sospesa": null
+    },
+    "43630ML": {
+     "sospesa": null
+    },
+    "19DF110": {
+     "sospesa": null
+    },
+    "19P075": {
+     "sospesa": null
+    },
+    "19P110": {
+     "sospesa": null
+    },
+    "19P125": {
+     "sospesa": null
+    },
+    "19DP110": {
+     "sospesa": null
+    },
+    "19DP125": {
+     "sospesa": null
+    },
+    "19DP200": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "431258",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "43250ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "43315ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "43400ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "43630ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DF110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P075",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DP110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DP125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DP200",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
