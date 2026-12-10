@@ -2153,6 +2153,63 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "199",
+   "data": "06/11/2026",
+   "cliente": "FEGIME ITALIA SPA",
+   "righe": {
+    "19P040": {
+     "sospesa": null
+    },
+    "19P050": {
+     "sospesa": null
+    },
+    "19P063": {
+     "sospesa": null
+    },
+    "19P075": {
+     "sospesa": null
+    },
+    "19P090": {
+     "sospesa": null
+    },
+    "19P125": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P040",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P050",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P063",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P075",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P090",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
