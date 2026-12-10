@@ -1648,6 +1648,31 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "1019",
+   "data": "12/03/2026",
+   "cliente": "PELLICELLI srl",
+   "righe": {
+    "19B200E": {
+     "sospesa": null
+    },
+    "43250ML": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "19B200E",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "43250ML",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
