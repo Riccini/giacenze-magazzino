@@ -2335,6 +2335,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "1158",
+   "data": "18/03/2025",
+   "cliente": "VITALE SUD SRL",
+   "righe": {
+    "19P160": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:56",
+     "art": "19P160",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
