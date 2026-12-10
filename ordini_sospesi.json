@@ -2210,6 +2210,31 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "134",
+   "data": "23/06/2026",
+   "cliente": "FEGIME ITALIA SPA",
+   "righe": {
+    "1120": {
+     "sospesa": null
+    },
+    "1122": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "1120",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "1122",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
