@@ -2393,6 +2393,31 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "5443",
+   "data": "02/12/2025",
+   "cliente": "TRADING SRL",
+   "righe": {
+    "19P200N": {
+     "sospesa": null
+    },
+    "0740SDR17": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:58",
+     "art": "19P200N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:58",
+     "art": "0740SDR17",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
