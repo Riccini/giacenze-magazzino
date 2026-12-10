@@ -2235,6 +2235,31 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "171",
+   "data": "23/09/2026",
+   "cliente": "FEGIME ITALIA SPA",
+   "righe": {
+    "31NT125": {
+     "sospesa": null
+    },
+    "19P125": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "31NT125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:54",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
