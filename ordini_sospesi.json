@@ -2006,6 +2006,47 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "2215",
+   "data": "22/05/2026",
+   "cliente": "SOCOS SRLS",
+   "righe": {
+    "433158": {
+     "sospesa": null
+    },
+    "43250ML": {
+     "sospesa": null
+    },
+    "43315ML": {
+     "sospesa": null
+    },
+    "43400ML": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:53",
+     "art": "43250ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:53",
+     "art": "43315ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:53",
+     "art": "43400ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:53",
+     "art": "433158",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
