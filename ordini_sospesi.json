@@ -2294,6 +2294,47 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "5582",
+   "data": "11/12/2024",
+   "cliente": "ZUMPANO IMPIANTI srl",
+   "righe": {
+    "19P110": {
+     "sospesa": null
+    },
+    "19P160": {
+     "sospesa": null
+    },
+    "0750TP08": {
+     "sospesa": null
+    },
+    "07MFF50": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:55",
+     "art": "19P110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:55",
+     "art": "19P160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:55",
+     "art": "0750TP08",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:55",
+     "art": "07MFF50",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
