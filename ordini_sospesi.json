@@ -2260,6 +2260,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "996",
+   "data": "11/03/2026",
+   "cliente": "SATEL SRL SOCIETA' GENERALE COSTRUZIONI",
+   "righe": {
+    "19P200N": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:55",
+     "art": "19P200N",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
