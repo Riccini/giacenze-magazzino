@@ -2418,6 +2418,31 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "2073",
+   "data": "12/05/2025",
+   "cliente": "AGROSUD SNC",
+   "righe": {
+    "08IR20P06": {
+     "sospesa": null
+    },
+    "0825P06": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:59",
+     "art": "08IR20P06",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:59",
+     "art": "0825P06",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
