@@ -1706,6 +1706,87 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "376",
+   "data": "28/01/2025",
+   "cliente": "EFFICACE IMPIANTI SRL",
+   "righe": {
+    "431608": {
+     "sospesa": null
+    },
+    "0632P16": {
+     "sospesa": null
+    },
+    "0663P16": {
+     "sospesa": null
+    },
+    "0650P16": {
+     "sospesa": null
+    },
+    "0640P16": {
+     "sospesa": null
+    },
+    "06B63P10": {
+     "sospesa": null
+    },
+    "0675P16M1": {
+     "sospesa": null
+    },
+    "43200ML": {
+     "sospesa": null
+    },
+    "19P063": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0632P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0663P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0650P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0640P16",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "06B63P10",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0675P16M1",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "43200ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "431608",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "19P063",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
