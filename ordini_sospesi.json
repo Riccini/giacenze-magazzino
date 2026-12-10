@@ -1673,6 +1673,39 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "2912",
+   "data": "08/07/2026",
+   "cliente": "A.R.MA. SRL UNIPERSONALE",
+   "righe": {
+    "08IR63P06": {
+     "sospesa": null
+    },
+    "0690P10": {
+     "sospesa": null
+    },
+    "0663P10": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "08IR63P06",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0690P10",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:51",
+     "art": "0663P10",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
