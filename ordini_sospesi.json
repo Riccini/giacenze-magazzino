@@ -2277,6 +2277,23 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "285",
+   "data": "07/11/2025",
+   "cliente": "FINELEX SCPA",
+   "righe": {
+    "0750TP12": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:55",
+     "art": "0750TP12",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
