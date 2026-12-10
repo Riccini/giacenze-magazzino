@@ -1981,6 +1981,31 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "216",
+   "data": "15/01/2026",
+   "cliente": "AREA EDILE SRL",
+   "righe": {
+    "19DP160": {
+     "sospesa": null
+    },
+    "08IR16P06": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DP160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "08IR16P06",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
