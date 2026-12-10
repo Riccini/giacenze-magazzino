@@ -2352,6 +2352,47 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "4790",
+   "data": "19/11/2026",
+   "cliente": "CAMAR SRL",
+   "righe": {
+    "43200ML": {
+     "sospesa": null
+    },
+    "43250ML": {
+     "sospesa": null
+    },
+    "43315ML": {
+     "sospesa": null
+    },
+    "43400ML": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:56",
+     "art": "43200ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:56",
+     "art": "43250ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:56",
+     "art": "43315ML",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:56",
+     "art": "43400ML",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
