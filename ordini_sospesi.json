@@ -1892,6 +1892,95 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "3757",
+   "data": "15/09/2026",
+   "cliente": "EDILIZIA DI LEONE SRL",
+   "righe": {
+    "431258": {
+     "sospesa": null
+    },
+    "431608": {
+     "sospesa": null
+    },
+    "19P040N": {
+     "sospesa": null
+    },
+    "19P050N": {
+     "sospesa": null
+    },
+    "19P075N": {
+     "sospesa": null
+    },
+    "19P090N": {
+     "sospesa": null
+    },
+    "19P110N": {
+     "sospesa": null
+    },
+    "19P125N": {
+     "sospesa": null
+    },
+    "19DP110": {
+     "sospesa": null
+    },
+    "19DP160": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "431258",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "431608",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P040N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P050N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P075N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P090N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P110N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19P125N",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DP110",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "10/12/2026 09:52",
+     "art": "19DP160",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
