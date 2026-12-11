@@ -2443,6 +2443,47 @@
      "azione": "sospeso tutto"
     }
    ]
+  },
+  {
+   "num": "4984",
+   "data": "09/12/2026",
+   "cliente": "VITALE SUD SRL",
+   "righe": {
+    "19P125": {
+     "sospesa": null
+    },
+    "19P160": {
+     "sospesa": null
+    },
+    "19MC125": {
+     "sospesa": null
+    },
+    "19MC160": {
+     "sospesa": null
+    }
+   },
+   "storico": [
+    {
+     "quando": "11/12/2026 16:50",
+     "art": "19P125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "11/12/2026 16:50",
+     "art": "19P160",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "11/12/2026 16:50",
+     "art": "19MC125",
+     "azione": "sospeso tutto"
+    },
+    {
+     "quando": "11/12/2026 16:50",
+     "art": "19MC160",
+     "azione": "sospeso tutto"
+    }
+   ]
   }
  ]
 }
